@@ -1,0 +1,163 @@
+.section {
+  background: #ffffff;
+}
+
+.inner {
+  max-width: var(--container);
+  margin: 0 auto;
+  padding: 96px 24px;
+}
+
+.head {
+  text-align: center;
+  margin-bottom: 56px;
+}
+
+.kicker {
+  color: var(--c-green-mid);
+  font-weight: 700;
+  font-size: 13px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  margin-bottom: 12px;
+}
+
+.title {
+  font-family: var(--font-display);
+  font-size: 38px;
+  font-weight: 700;
+  letter-spacing: -0.015em;
+  margin: 0;
+  text-wrap: balance;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+}
+
+.card {
+  background: var(--c-surface);
+  border: 1px solid var(--c-border);
+  border-radius: 20px;
+  padding: 28px 26px;
+}
+
+.iconWrap {
+  width: 44px;
+  height: 44px;
+  border-radius: 13px;
+  background: var(--c-tint);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 18px;
+}
+
+.cardTitle {
+  font-family: var(--font-display);
+  font-size: 19px;
+  font-weight: 600;
+  margin: 0 0 8px;
+}
+
+.cardDesc {
+  margin: 0;
+  font-size: 14.5px;
+  line-height: 1.6;
+  color: var(--c-text);
+  text-wrap: pretty;
+}
+
+.banner {
+  margin-top: 22px;
+  background: var(--c-tint);
+  border: 1px solid #cdeeda;
+  border-radius: 22px;
+  padding: 26px 30px;
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+
+.bannerIcon {
+  width: 50px;
+  height: 50px;
+  border-radius: 15px;
+  background: var(--c-green);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.bannerText {
+  flex: 1;
+  min-width: 220px;
+}
+
+.bannerTitle {
+  display: block;
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 19px;
+  margin-bottom: 4px;
+}
+
+.bannerDesc {
+  display: block;
+  font-size: 15px;
+  line-height: 1.55;
+  color: var(--c-text);
+  text-wrap: pretty;
+}
+
+.payRow {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.payPill {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  background: #ffffff;
+  border: 1px solid #cdeeda;
+  border-radius: 12px;
+  padding: 10px 16px;
+  font-weight: 700;
+  font-size: 15px;
+  color: var(--c-ink);
+}
+
+@media (max-width: 900px) {
+  .inner {
+    padding: 64px 24px;
+  }
+
+  .grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 639px) {
+  .inner {
+    padding: 48px 20px;
+  }
+
+  .title {
+    font-size: 28px;
+  }
+
+  .grid {
+    grid-template-columns: 1fr;
+  }
+
+  .banner {
+    padding: 22px 20px;
+  }
+}

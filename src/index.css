@@ -1,0 +1,97 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap');
+
+:root {
+  --c-ink: #12261a;
+  --c-text: #3c5346;
+  --c-text-soft: #6b8272;
+  --c-green: #2dbb54;
+  --c-green-dark: #26a449;
+  --c-green-deep: #167a38;
+  --c-green-mid: #1a9e44;
+  --c-tint: #e8f7ee;
+  --c-tint-soft: #f4faf6;
+  --c-surface: #f7fbf8;
+  --c-border: #e4efe7;
+  --c-border-soft: #eaf2ec;
+  --font-display: 'Space Grotesk', sans-serif;
+  --font-body: 'Instrument Sans', sans-serif;
+  --container: 1160px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Instrument Sans', sans-serif;
+  color: #12261a;
+  background: #ffffff;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: clip;
+}
+
+a {
+  color: #1a9e44;
+  text-decoration: none;
+}
+
+a:hover {
+  color: #0e7c31;
+}
+
+::selection {
+  background: #c9efd6;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+img {
+  max-width: 100%;
+}
+
+button {
+  font-family: inherit;
+}
+
+@keyframes senvia-marquee {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+
+@keyframes senvia-float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-7px); }
+}
+
+/* hover utilities (mirrors style-hover in the original markup) */
+.hv-nav:hover { color: #12261a !important; }
+.hv-cta:hover { background: #26a449 !important; }
+.hv-lift:hover { transform: translateY(-2px) !important; }
+.hv-social:hover { background: #e8f7ee !important; }
+
+.senvia-marquee-track {
+  display: flex;
+  width: max-content;
+  gap: 14px;
+  animation: senvia-marquee 36s linear infinite;
+}
+
+.senvia-reviews-scroll {
+  display: flex;
+  gap: 20px;
+  overflow-x: auto;
+  padding: 4px 4px 22px;
+  scroll-snap-type: x mandatory;
+}
+
+.senvia-reviews-scroll::-webkit-scrollbar {
+  height: 8px;
+}
+
+.senvia-reviews-scroll::-webkit-scrollbar-thumb {
+  background: #cdeeda;
+  border-radius: 999px;
+}
